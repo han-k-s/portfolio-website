@@ -1,7 +1,16 @@
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<!-- Uploaded to: SVG Repo, www.svgrepo.com, Transformed by: SVG Repo Mixer Tools -->
-<svg fill="#ffffff" height="800px" width="800px" version="1.1" id="XMLID_287_" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 24 24" xml:space="preserve" stroke="#ffffff">
-<g id="SVGRepo_bgCarrier" stroke-width="0"/>
-<g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"/>
-<g id="SVGRepo_iconCarrier"> <g id="next"> <g> <polygon points="6.8,23.7 5.4,22.3 15.7,12 5.4,1.7 6.8,0.3 18.5,12 "/> </g> </g> </g>
-</svg>
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.75" clip-path="url(#clip0_2003_26)">
+<circle cx="400" cy="400" r="400" fill="#141313"/>
+<path d="M275.775 587.931L460.058 400.001L275.775 212.068L335.369 147.889L589.636 400L335.369 652.111L275.775 587.931Z" fill="white"/>
+<mask id="stroke0_2003_26" maskUnits="userSpaceOnUse" x="247.636" y="119.111" width="371" height="562" fill="black">
+<rect fill="white" x="247.636" y="119.111" width="371" height="562"/>
+<path d="M275.775 587.931L460.058 400.001L275.775 212.068L335.369 147.889L589.636 400L335.369 652.111L275.775 587.931Z"/>
+</mask>
+<path d="M275.775 587.931L460.058 400.001L275.775 212.068L335.369 147.889L589.636 400L335.369 652.111L275.775 587.931Z" stroke-width="40" stroke="white" mask="url(#stroke0_2003_26)"/>
+</g>
+<defs>
+<clipPath id="clip0_2003_26">
+<rect width="800" height="800" fill="white"/>
+</clipPath>
+</defs>
+</svg>
