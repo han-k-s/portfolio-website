@@ -15,6 +15,12 @@ document.addEventListener('DOMContentLoaded', function () {
         closeImage()
     });
 
+    document.addEventListener("keydown", function (event) {
+        if (event.key == "Escape") {
+            closeImage()
+        }
+    })
+
     let next = document.getElementById('next')
     next.addEventListener('click', function () {
         if (index >= images.length - 1) {

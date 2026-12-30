@@ -1,5 +1,9 @@
 /* Universal*/
 
+* {
+    box-sizing: border-box;
+}
+
 html {
     background-color: rgb(20, 19, 19);
 }
@@ -30,7 +34,7 @@ h2 {
     margin-top: 120px;
     margin-bottom: 20px;
     padding-bottom: 8px;
-    border-bottom: 1px solid #ffffff;
+    border-bottom: 1.5px solid #ffffff;
     line-height: 100%;
     width: calc(100% - 0.75vw);
 }
@@ -51,7 +55,7 @@ h4 {
 
 h5 {
     font-weight: 300;
-    font-size: 2vw;
+    font-size: 1.9rem;
     margin-bottom: 20px;
     margin-right: 20px;
     text-transform: none;
@@ -84,9 +88,8 @@ p {
 
 .column {
     display: block;
-    width: calc(50% - 25px);
+    flex: 1;
     margin: 0;
-    margin-right: 25px;
     height: 100%;
 }
 
@@ -94,7 +97,7 @@ p {
     display: flex;
     flex-wrap: wrap;
     width: 100%;
-    /* margin-bottom: 20px; */
+    gap: 1.75%;
 }
 
 a {
@@ -208,10 +211,6 @@ a.page span {
     display: none;
 }
 
-.dark-on-dark {
-    border: solid 2px #ffffff1a
-}
-
 /* Home Page*/
 
 #introtext {
@@ -223,10 +222,6 @@ a.page span {
     width: 99%;
     object-fit: cover;
     position: center center;
-}
-
-.light {
-    border: solid 2px #ffffff;
 }
 
 /*About Page*/
@@ -248,6 +243,10 @@ a.page span {
     margin: 0 0.75vw 0.75vw 0;
 }
 
+#about-content h3 {
+    margin-top: 0;
+}
+
 /* Project Pages */
 
 .headerimg {
@@ -263,7 +262,7 @@ a.page span {
     position: relative;
     z-index: 1;
     margin-top: calc(100vh - 175px);
-    padding: 20px 2% 20px 0;
+    padding: 20px 30px 20px 0;
     background-color: rgb(20, 19, 19);
     color: white;
 }
@@ -329,27 +328,15 @@ div:has(a.project-link) {
     width: 100%;
 }
 
-.project-content .main {
+/* .project-content .main {
     max-width: 1300px;
-}
+} */
 
 #sign-in-hero {
     object-fit: cover;
     height: 100vw;
     max-height: 700px;
     width: 100%;
-}
-
-.page-content .project-content .brand>*,
-.page-content .project-content .spectacle-spreads>* {
-    width: calc(33.33% - 0.75vw);
-    margin: 0 0.75vw 15px 0;
-}
-
-.page-content .project-content .brandcard img {
-    width: calc(50% - 0.75vw);
-    margin: 0.75vw 0.75vw 0 0;
-    height: 100%;
 }
 
 .video-container {
@@ -391,12 +378,12 @@ div:has(a.project-link) {
 }
 
 #automations {
-    width: 34%;
+    flex: 1;
     margin-right: 0.75vw;
 }
 
 #campaigns {
-    width: 62%;
+    flex: 2;
 }
 
 #counterpoint-type .column video {
@@ -421,12 +408,13 @@ div:has(a.project-link) {
 
 /* Modal */
 
-.image-grid img {
+.image {
+    border: solid 1.5px rgb(20, 19, 19);
     cursor: pointer;
 }
 
 .image:hover {
-    border: solid 2px rgb(0, 203, 225)
+    border: solid 1.5px rgb(0, 203, 225)
 }
 
 #modal {
@@ -454,11 +442,10 @@ div:has(a.project-link) {
 #close {
     cursor: pointer;
     position: absolute;
-    top: 0;
-    right: 0;
+    top: 25px;
+    right: 25px;
     width: 30px;
     height: 30px;
-    padding: 20px;
 }
 
 #previous,
@@ -466,7 +453,7 @@ div:has(a.project-link) {
     cursor: pointer;
     width: 30px;
     height: 30px;
-    padding: 20px;
+    margin: 0 25px;
 }
 
 #previous {
@@ -501,14 +488,14 @@ div:has(a.project-link) {
 
 @media (max-width: 1335px) {
 
-    .page-content .project-content .brand>*,
+    /* .page-content .project-content .brand>*,
     .page-content .project-content .spectacle-spreads>* {
         width: calc(50% - 0.75vw);
     }
 
     .project-content .brand .column {
         width: 100%;
-    }
+    } */
 }
 
 @media (max-width: 1150px) {
@@ -621,7 +608,7 @@ div:has(a.project-link) {
         padding-left: 0;
         color: white;
         background-color: rgba(0, 0, 0, 0);
-        border-bottom: solid 1px white;
+        border-bottom: solid 1.5px white;
         transition: none;
     }
 
@@ -675,11 +662,11 @@ div:has(a.project-link) {
 
 
     .image:hover {
-        border: solid 2px #ffffff30
+        border: solid 1.5px #ffffff30
     }
 
     .light:hover {
-        border: solid 2px #ffffff
+        border: solid 1.5px #ffffff
     }
 
     #modal {
